@@ -135,7 +135,11 @@ def plan(i):
     if i==17:box(209,218,330,64,'none',rust,2,'5 4')
     if i==18:
         line('M201 166H543V30H713V166H961V334H713V470H543V334H201',rust,3,'none','8 4')
-    if k>=19:box(848,129,24,41,wash,rust,4)
+    if k >= 19:
+        if i == 20:
+            box(848, 129, 24, 41)
+        else:
+            box(848, 129, 24, 41, wash, rust, 4)
     if i in (0,20):
         label(370,137,'WEST TOWER');line('M302 132H154V210',fine,1.5)
         label(407,402,'OCTAGON');line('M460 397H493L568 311',fine,1.5)
